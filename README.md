@@ -17,8 +17,8 @@ Participan **16 equipos** divididos en **2 zonas de 8**. El torneo se juega en d
 
 | Instancia | Cruces |
 |---|---|
-| Cuartos de final | 1° vs 4° y 2° vs 3° de cada zona |
-| Semifinales | Ganadores de cuartos de la misma zona |
-| Final | Campeón Zona A vs Campeón Zona B |
+| Cuartos de final | 1°A vs 4°B, 2°B vs 3°A, 1°B vs 4°A y 2°A vs 3°B |
+| Semifinales | Ganadores de las llaves 1-2 y de las llaves 3-4 |
+| Final | Ganadores de las semifinales |
 
 - Partido único. Si hay empate, se define por penales.
