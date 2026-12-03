@@ -69,16 +69,15 @@ Equipo más goleado: **Newell's Old Boys**, con 13 goles en contra.
 
 | # | Jugador | Equipo | Goles |
 |:---:|---|---|:---:|
-| 1 | Matías Ledesma | Talleres | 8 |
-| 2 | Franco Quiroga | Rosario Central | 6 |
-| 3 | Lucas Benítez | Boca Juniors | 5 |
-| 4 | Tomás Aguirre | Racing Club | 5 |
-| 5 | Nicolás Peralta | Argentinos Juniors | 5 |
-| 6 | Agustín Godoy | Talleres | 4 |
-| 7 | Joaquín Medina | Estudiantes de La Plata | 4 |
-| 8 | Bruno Correa | Estudiantes de Río Cuarto | 4 |
-| 9 | Ramiro Ojeda | Newell's Old Boys | 4 |
-| 10 | Facundo Rojas | Independiente | 3 |
+| 1 | Agustin Alvarez | Talleres | 8 |
+| 2 | Angel Dimaria | Rosario Central | 6 |
+| 3 | Miguel Merentiel | Boca Juniors | 5 |
+| 4 | Anibal Martinez | Racing Club | 5 |
+| 5 | Tomas Molina | Argentinos Juniors | 5 |
+| 6 | Giovanni Baroni | Talleres | 4 |
+| 7 | Tiago Palacios | Estudiantes de La Plata | 4 |
+| 8 | Guido Carrillo | Estudiantes de Río Cuarto | 4 |
+
 
 ## Récords
 
